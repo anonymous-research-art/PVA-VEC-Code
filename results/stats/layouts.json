@@ -1,0 +1,2766 @@
+{
+ "eval/2d_A": {
+  "n": 50,
+  "ours_safe": 50,
+  "ours_wilson": [
+   92.86523998213858,
+   99.99999999999999
+  ],
+  "tests": {
+   "Point-EC": {
+    "steps_p": 7.477000296920735e-10,
+    "steps_median_diff": 202.5,
+    "steps_mean_diff": 187.54,
+    "slower_trials": 50,
+    "faster_trials": 0,
+    "both_safe": 13,
+    "steps_median_diff_both_safe": 139.0,
+    "safe_p": 1.4551915228366852e-11,
+    "safe_only_ours": 37,
+    "safe_only_other": 0,
+    "success_p": 1.4551915228366852e-11,
+    "steps_p_bonf": 4.486200178152441e-09,
+    "safe_p_bonf": 8.731149137020111e-11,
+    "success_p_bonf": 8.731149137020111e-11
+   },
+   "Orig-VEC": {
+    "steps_p": 7.517719802882833e-10,
+    "steps_median_diff": 202.0,
+    "steps_mean_diff": 197.16,
+    "slower_trials": 50,
+    "faster_trials": 0,
+    "both_safe": 7,
+    "steps_median_diff_both_safe": 143.0,
+    "safe_p": 2.2737367544323206e-13,
+    "safe_only_ours": 43,
+    "safe_only_other": 0,
+    "success_p": 2.2737367544323206e-13,
+    "steps_p_bonf": 4.5106318817296995e-09,
+    "safe_p_bonf": 1.3642420526593924e-12,
+    "success_p_bonf": 1.3642420526593924e-12
+   },
+   "KL-Footprint": {
+    "steps_p": 7.500729198134526e-10,
+    "steps_median_diff": 203.5,
+    "steps_mean_diff": 203.72,
+    "slower_trials": 50,
+    "faster_trials": 0,
+    "both_safe": 0,
+    "steps_median_diff_both_safe": null,
+    "safe_p": 1.7763568394002505e-15,
+    "safe_only_ours": 50,
+    "safe_only_other": 0,
+    "success_p": 1.7763568394002505e-15,
+    "steps_p_bonf": 4.500437518880716e-09,
+    "safe_p_bonf": 1.0658141036401503e-14,
+    "success_p_bonf": 1.0658141036401503e-14
+   },
+   "HEDAC": {
+    "steps_p": 7.539859267508618e-10,
+    "steps_median_diff": 175.0,
+    "steps_mean_diff": 158.5,
+    "slower_trials": 50,
+    "faster_trials": 0,
+    "both_safe": 24,
+    "steps_median_diff_both_safe": 108.0,
+    "safe_p": 2.9802322387695312e-08,
+    "safe_only_ours": 26,
+    "safe_only_other": 0,
+    "success_p": 2.9802322387695312e-08,
+    "steps_p_bonf": 4.523915560505171e-09,
+    "safe_p_bonf": 1.7881393432617188e-07,
+    "success_p_bonf": 1.7881393432617188e-07
+   },
+   "NBV": {
+    "steps_p": 1.5573995228782214e-09,
+    "steps_median_diff": 69.0,
+    "steps_mean_diff": 69.74,
+    "slower_trials": 47,
+    "faster_trials": 2,
+    "both_safe": 50,
+    "steps_median_diff_both_safe": 69.0,
+    "safe_p": 1.0,
+    "safe_only_ours": 0,
+    "safe_only_other": 0,
+    "success_p": 1.0,
+    "steps_p_bonf": 9.344397137269329e-09,
+    "safe_p_bonf": 1.0,
+    "success_p_bonf": 1.0
+   },
+   "Bayes-Orig-VEC": {
+    "steps_p": 7.507521296629246e-10,
+    "steps_median_diff": 202.5,
+    "steps_mean_diff": 197.42,
+    "slower_trials": 50,
+    "faster_trials": 0,
+    "both_safe": 2,
+    "steps_median_diff_both_safe": 56.0,
+    "safe_p": 7.105427357601002e-15,
+    "safe_only_ours": 48,
+    "safe_only_other": 0,
+    "success_p": 7.105427357601002e-15,
+    "steps_p_bonf": 4.504512777977548e-09,
+    "safe_p_bonf": 4.263256414560601e-14,
+    "success_p_bonf": 4.263256414560601e-14
+   }
+  },
+  "speed": {
+   "Point-EC": {
+    "over_speed_pct": 0.07168111002638974,
+    "v_max": 0.47896629571914673,
+    "mean_speed": 0.19759205222129822,
+    "worst_clearance": 0.014563216865062713
+   },
+   "Orig-VEC": {
+    "over_speed_pct": 0.026578073089700997,
+    "v_max": 0.481198787689209,
+    "mean_speed": 0.12093210130929948,
+    "worst_clearance": 0.016020930409431457
+   },
+   "KL-Footprint": {
+    "over_speed_pct": 0.0,
+    "v_max": 0.451221764087677,
+    "mean_speed": 0.016049582939594985,
+    "worst_clearance": 0.020195863246917724
+   },
+   "HEDAC": {
+    "over_speed_pct": 0.4627350215839936,
+    "v_max": 0.4876353144645691,
+    "mean_speed": 0.15340207606554032,
+    "worst_clearance": 0.0013341261446475974
+   },
+   "NBV": {
+    "over_speed_pct": 0.0,
+    "v_max": 0.4541935324668884,
+    "mean_speed": 0.22188507944345473,
+    "worst_clearance": 0.01872463062405586
+   },
+   "Bayes-Orig-VEC": {
+    "over_speed_pct": 0.0,
+    "v_max": 0.4458112418651581,
+    "mean_speed": 0.02916242661420256,
+    "worst_clearance": 0.01969363823533058
+   },
+   "Bayes-PVA-VEC": {
+    "over_speed_pct": 0.3313019534821596,
+    "v_max": 0.4853515326976776,
+    "mean_speed": 0.23942866921424866,
+    "worst_clearance": 0.012648492157459258
+   }
+  }
+ },
+ "eval/2d_B": {
+  "n": 50,
+  "ours_safe": 50,
+  "ours_wilson": [
+   92.86523998213858,
+   99.99999999999999
+  ],
+  "tests": {
+   "Point-EC": {
+    "steps_p": 8.014812049467948e-10,
+    "steps_median_diff": 176.5,
+    "steps_mean_diff": 160.96,
+    "slower_trials": 49,
+    "faster_trials": 1,
+    "both_safe": 23,
+    "steps_median_diff_both_safe": 111.0,
+    "safe_p": 1.4901161193847656e-08,
+    "safe_only_ours": 27,
+    "safe_only_other": 0,
+    "success_p": 1.4901161193847656e-08,
+    "steps_p_bonf": 4.808887229680769e-09,
+    "safe_p_bonf": 8.940696716308594e-08,
+    "success_p_bonf": 8.940696716308594e-08
+   },
+   "Orig-VEC": {
+    "steps_p": 7.539859267508618e-10,
+    "steps_median_diff": 132.0,
+    "steps_mean_diff": 132.26,
+    "slower_trials": 50,
+    "faster_trials": 0,
+    "both_safe": 37,
+    "steps_median_diff_both_safe": 114.0,
+    "safe_p": 0.000244140625,
+    "safe_only_ours": 13,
+    "safe_only_other": 0,
+    "success_p": 0.000244140625,
+    "steps_p_bonf": 4.523915560505171e-09,
+    "safe_p_bonf": 0.00146484375,
+    "success_p_bonf": 0.00146484375
+   },
+   "KL-Footprint": {
+    "steps_p": 7.948198674588504e-10,
+    "steps_median_diff": 210.0,
+    "steps_mean_diff": 192.56,
+    "slower_trials": 49,
+    "faster_trials": 1,
+    "both_safe": 8,
+    "steps_median_diff_both_safe": 130.5,
+    "safe_p": 4.547473508864641e-13,
+    "safe_only_ours": 42,
+    "safe_only_other": 0,
+    "success_p": 4.547473508864641e-13,
+    "steps_p_bonf": 4.7689192047531025e-09,
+    "safe_p_bonf": 2.7284841053187847e-12,
+    "success_p_bonf": 2.7284841053187847e-12
+   },
+   "HEDAC": {
+    "steps_p": 8.005781047326387e-10,
+    "steps_median_diff": 175.0,
+    "steps_mean_diff": 155.64,
+    "slower_trials": 49,
+    "faster_trials": 1,
+    "both_safe": 24,
+    "steps_median_diff_both_safe": 98.5,
+    "safe_p": 2.9802322387695312e-08,
+    "safe_only_ours": 26,
+    "safe_only_other": 0,
+    "success_p": 2.9802322387695312e-08,
+    "steps_p_bonf": 4.803468628395832e-09,
+    "safe_p_bonf": 1.7881393432617188e-07,
+    "success_p_bonf": 1.7881393432617188e-07
+   },
+   "NBV": {
+    "steps_p": 1.8546308844075775e-07,
+    "steps_median_diff": 41.5,
+    "steps_mean_diff": 40.42,
+    "slower_trials": 42,
+    "faster_trials": 8,
+    "both_safe": 50,
+    "steps_median_diff_both_safe": 41.5,
+    "safe_p": 1.0,
+    "safe_only_ours": 0,
+    "safe_only_other": 0,
+    "success_p": 1.0,
+    "steps_p_bonf": 1.1127785306445465e-06,
+    "safe_p_bonf": 1.0,
+    "success_p_bonf": 1.0
+   },
+   "Bayes-Orig-VEC": {
+    "steps_p": 8.228756481562395e-10,
+    "steps_median_diff": 206.5,
+    "steps_mean_diff": 163.22,
+    "slower_trials": 49,
+    "faster_trials": 1,
+    "both_safe": 12,
+    "steps_median_diff_both_safe": 11.0,
+    "safe_p": 7.275957614183426e-12,
+    "safe_only_ours": 38,
+    "safe_only_other": 0,
+    "success_p": 7.275957614183426e-12,
+    "steps_p_bonf": 4.937253888937437e-09,
+    "safe_p_bonf": 4.3655745685100555e-11,
+    "success_p_bonf": 4.3655745685100555e-11
+   }
+  },
+  "speed": {
+   "Point-EC": {
+    "over_speed_pct": 0.14421740843971287,
+    "v_max": 0.4839622974395752,
+    "mean_speed": 0.2301542976498604,
+    "worst_clearance": 0.014636649787425994
+   },
+   "Orig-VEC": {
+    "over_speed_pct": 0.11372923155195305,
+    "v_max": 0.48845937848091125,
+    "mean_speed": 0.15693143814802168,
+    "worst_clearance": 0.000567804127931594
+   },
+   "KL-Footprint": {
+    "over_speed_pct": 0.0,
+    "v_max": 0.45178326964378357,
+    "mean_speed": 0.05945406349375844,
+    "worst_clearance": 0.01988311767578125
+   },
+   "HEDAC": {
+    "over_speed_pct": 0.5522642062354972,
+    "v_max": 0.5138044953346252,
+    "mean_speed": 0.1481751909852028,
+    "worst_clearance": 0.006838123351335525
+   },
+   "NBV": {
+    "over_speed_pct": 0.0,
+    "v_max": 0.4552951455116272,
+    "mean_speed": 0.20921187251806259,
+    "worst_clearance": 0.01793558433651924
+   },
+   "Bayes-Orig-VEC": {
+    "over_speed_pct": 0.0,
+    "v_max": 0.4576336443424225,
+    "mean_speed": 0.09098266877233982,
+    "worst_clearance": 0.013297143429517745
+   },
+   "Bayes-PVA-VEC": {
+    "over_speed_pct": 0.25959698315374413,
+    "v_max": 0.5091256499290466,
+    "mean_speed": 0.24560616940259933,
+    "worst_clearance": 0.017650763541460036
+   }
+  }
+ },
+ "eval/2d_C": {
+  "n": 50,
+  "ours_safe": 50,
+  "ours_wilson": [
+   92.86523998213858,
+   99.99999999999999
+  ],
+  "tests": {
+   "Point-EC": {
+    "steps_p": 7.456714929772728e-10,
+    "steps_median_diff": 206.0,
+    "steps_mean_diff": 186.78,
+    "slower_trials": 50,
+    "faster_trials": 0,
+    "both_safe": 17,
+    "steps_median_diff_both_safe": 149.0,
+    "safe_p": 2.3283064365386963e-10,
+    "safe_only_ours": 33,
+    "safe_only_other": 0,
+    "success_p": 2.3283064365386963e-10,
+    "steps_p_bonf": 4.4740289578636365e-09,
+    "safe_p_bonf": 1.3969838619232178e-09,
+    "success_p_bonf": 1.3969838619232178e-09
+   },
+   "Orig-VEC": {
+    "steps_p": 7.319416180855634e-10,
+    "steps_median_diff": 208.0,
+    "steps_mean_diff": 205.22,
+    "slower_trials": 50,
+    "faster_trials": 0,
+    "both_safe": 3,
+    "steps_median_diff_both_safe": 146.0,
+    "safe_p": 1.4210854715202004e-14,
+    "safe_only_ours": 47,
+    "safe_only_other": 0,
+    "success_p": 1.4210854715202004e-14,
+    "steps_p_bonf": 4.391649708513381e-09,
+    "safe_p_bonf": 8.526512829121202e-14,
+    "success_p_bonf": 8.526512829121202e-14
+   },
+   "KL-Footprint": {
+    "steps_p": 7.302828759574876e-10,
+    "steps_median_diff": 208.0,
+    "steps_mean_diff": 208.88,
+    "slower_trials": 50,
+    "faster_trials": 0,
+    "both_safe": 0,
+    "steps_median_diff_both_safe": null,
+    "safe_p": 1.7763568394002505e-15,
+    "safe_only_ours": 50,
+    "safe_only_other": 0,
+    "success_p": 1.7763568394002505e-15,
+    "steps_p_bonf": 4.381697255744926e-09,
+    "safe_p_bonf": 1.0658141036401503e-14,
+    "success_p_bonf": 1.0658141036401503e-14
+   },
+   "HEDAC": {
+    "steps_p": 7.521122069214678e-10,
+    "steps_median_diff": 121.0,
+    "steps_mean_diff": 143.46,
+    "slower_trials": 50,
+    "faster_trials": 0,
+    "both_safe": 39,
+    "steps_median_diff_both_safe": 111.0,
+    "safe_p": 0.0009765625,
+    "safe_only_ours": 11,
+    "safe_only_other": 0,
+    "success_p": 0.0009765625,
+    "steps_p_bonf": 4.512673241528807e-09,
+    "safe_p_bonf": 0.005859375,
+    "success_p_bonf": 0.005859375
+   },
+   "NBV": {
+    "steps_p": 7.431427745602855e-10,
+    "steps_median_diff": 47.0,
+    "steps_mean_diff": 52.36,
+    "slower_trials": 50,
+    "faster_trials": 0,
+    "both_safe": 50,
+    "steps_median_diff_both_safe": 47.0,
+    "safe_p": 1.0,
+    "safe_only_ours": 0,
+    "safe_only_other": 0,
+    "success_p": 1.0,
+    "steps_p_bonf": 4.458856647361713e-09,
+    "safe_p_bonf": 1.0,
+    "success_p_bonf": 1.0
+   },
+   "Bayes-Orig-VEC": {
+    "steps_p": 7.302828759574876e-10,
+    "steps_median_diff": 208.0,
+    "steps_mean_diff": 208.88,
+    "slower_trials": 50,
+    "faster_trials": 0,
+    "both_safe": 0,
+    "steps_median_diff_both_safe": null,
+    "safe_p": 1.7763568394002505e-15,
+    "safe_only_ours": 50,
+    "safe_only_other": 0,
+    "success_p": 1.7763568394002505e-15,
+    "steps_p_bonf": 4.381697255744926e-09,
+    "safe_p_bonf": 1.0658141036401503e-14,
+    "success_p_bonf": 1.0658141036401503e-14
+   }
+  },
+  "speed": {
+   "Point-EC": {
+    "over_speed_pct": 0.10610173636585964,
+    "v_max": 0.48264026641845703,
+    "mean_speed": 0.22393198639154435,
+    "worst_clearance": 0.015917657911777496
+   },
+   "Orig-VEC": {
+    "over_speed_pct": 0.0930232558139535,
+    "v_max": 0.48598024249076843,
+    "mean_speed": 0.10346384115517139,
+    "worst_clearance": 0.014390911012887954
+   },
+   "KL-Footprint": {
+    "over_speed_pct": 0.0,
+    "v_max": 0.43053558468818665,
+    "mean_speed": 0.00946336897322908,
+    "worst_clearance": 0.03122579962015152
+   },
+   "HEDAC": {
+    "over_speed_pct": 0.16108380722226137,
+    "v_max": 0.4787053167819977,
+    "mean_speed": 0.21347377985715865,
+    "worst_clearance": 0.005124594122171401
+   },
+   "NBV": {
+    "over_speed_pct": 0.0,
+    "v_max": 0.4513525664806366,
+    "mean_speed": 0.2230697700381279,
+    "worst_clearance": 0.02928172707557678
+   },
+   "Bayes-Orig-VEC": {
+    "over_speed_pct": 0.0,
+    "v_max": 0.4572836458683014,
+    "mean_speed": 0.048016277393326166,
+    "worst_clearance": 0.017016044855117797
+   },
+   "Bayes-PVA-VEC": {
+    "over_speed_pct": 0.1330605933358931,
+    "v_max": 0.4761391580104828,
+    "mean_speed": 0.33910534143447874,
+    "worst_clearance": 0.019535220265388488
+   }
+  }
+ },
+ "eval/2d_D": {
+  "n": 50,
+  "ours_safe": 50,
+  "ours_wilson": [
+   92.86523998213858,
+   99.99999999999999
+  ],
+  "tests": {
+   "Point-EC": {
+    "steps_p": 1.0860387708839488e-09,
+    "steps_median_diff": 159.0,
+    "steps_mean_diff": 158.54,
+    "slower_trials": 47,
+    "faster_trials": 3,
+    "both_safe": 28,
+    "steps_median_diff_both_safe": 131.5,
+    "safe_p": 4.76837158203125e-07,
+    "safe_only_ours": 22,
+    "safe_only_other": 0,
+    "success_p": 4.76837158203125e-07,
+    "steps_p_bonf": 6.516232625303693e-09,
+    "safe_p_bonf": 2.86102294921875e-06,
+    "success_p_bonf": 2.86102294921875e-06
+   },
+   "Orig-VEC": {
+    "steps_p": 9.25744838667388e-09,
+    "steps_median_diff": 83.0,
+    "steps_mean_diff": 95.92,
+    "slower_trials": 44,
+    "faster_trials": 6,
+    "both_safe": 44,
+    "steps_median_diff_both_safe": 57.5,
+    "safe_p": 0.03125,
+    "safe_only_ours": 6,
+    "safe_only_other": 0,
+    "success_p": 0.03125,
+    "steps_p_bonf": 5.554469032004327e-08,
+    "safe_p_bonf": 0.1875,
+    "success_p_bonf": 0.1875
+   },
+   "KL-Footprint": {
+    "steps_p": 7.534744968972034e-10,
+    "steps_median_diff": 235.0,
+    "steps_mean_diff": 224.54,
+    "slower_trials": 50,
+    "faster_trials": 0,
+    "both_safe": 0,
+    "steps_median_diff_both_safe": null,
+    "safe_p": 1.7763568394002505e-15,
+    "safe_only_ours": 50,
+    "safe_only_other": 0,
+    "success_p": 1.7763568394002505e-15,
+    "steps_p_bonf": 4.5208469813832205e-09,
+    "safe_p_bonf": 1.0658141036401503e-14,
+    "success_p_bonf": 1.0658141036401503e-14
+   },
+   "HEDAC": {
+    "steps_p": 8.500841019552914e-09,
+    "steps_median_diff": 103.5,
+    "steps_mean_diff": 113.34,
+    "slower_trials": 45,
+    "faster_trials": 5,
+    "both_safe": 35,
+    "steps_median_diff_both_safe": 60.0,
+    "safe_p": 6.103515625e-05,
+    "safe_only_ours": 15,
+    "safe_only_other": 0,
+    "success_p": 6.103515625e-05,
+    "steps_p_bonf": 5.1005046117317485e-08,
+    "safe_p_bonf": 0.0003662109375,
+    "success_p_bonf": 0.0003662109375
+   },
+   "NBV": {
+    "steps_p": 7.59142945831148e-08,
+    "steps_median_diff": 57.5,
+    "steps_mean_diff": 75.92,
+    "slower_trials": 44,
+    "faster_trials": 5,
+    "both_safe": 45,
+    "steps_median_diff_both_safe": 54.0,
+    "safe_p": 0.0625,
+    "safe_only_ours": 5,
+    "safe_only_other": 0,
+    "success_p": 0.0625,
+    "steps_p_bonf": 4.554857674986888e-07,
+    "safe_p_bonf": 0.375,
+    "success_p_bonf": 0.375
+   },
+   "Bayes-Orig-VEC": {
+    "steps_p": 1.4666365857832021e-09,
+    "steps_median_diff": 179.0,
+    "steps_mean_diff": 155.02,
+    "slower_trials": 49,
+    "faster_trials": 1,
+    "both_safe": 24,
+    "steps_median_diff_both_safe": 79.0,
+    "safe_p": 2.9802322387695312e-08,
+    "safe_only_ours": 26,
+    "safe_only_other": 0,
+    "success_p": 2.9802322387695312e-08,
+    "steps_p_bonf": 8.799819514699213e-09,
+    "safe_p_bonf": 1.7881393432617188e-07,
+    "success_p_bonf": 1.7881393432617188e-07
+   }
+  },
+  "speed": {
+   "Point-EC": {
+    "over_speed_pct": 0.14680537556475665,
+    "v_max": 0.48128601908683777,
+    "mean_speed": 0.20994014099240302,
+    "worst_clearance": 0.012600190043449401
+   },
+   "Orig-VEC": {
+    "over_speed_pct": 0.052865675435252245,
+    "v_max": 0.4820082187652588,
+    "mean_speed": 0.15834492444992065,
+    "worst_clearance": 0.004257272034883498
+   },
+   "KL-Footprint": {
+    "over_speed_pct": 0.0,
+    "v_max": 0.4545897841453552,
+    "mean_speed": 0.02747910572215915,
+    "worst_clearance": 0.01973675474524498
+   },
+   "HEDAC": {
+    "over_speed_pct": 0.5346140795070755,
+    "v_max": 0.4937556982040405,
+    "mean_speed": 0.16083131661638617,
+    "worst_clearance": 0.003701808899641036
+   },
+   "NBV": {
+    "over_speed_pct": 0.0,
+    "v_max": 0.45995765924453735,
+    "mean_speed": 0.1827942168340087,
+    "worst_clearance": 0.014770357906818389
+   },
+   "Bayes-Orig-VEC": {
+    "over_speed_pct": 0.0,
+    "v_max": 0.4639889597892761,
+    "mean_speed": 0.10170691698789597,
+    "worst_clearance": 0.014194364696741103
+   },
+   "Bayes-PVA-VEC": {
+    "over_speed_pct": 1.1441425086449168,
+    "v_max": 0.5109915137290955,
+    "mean_speed": 0.279122853577137,
+    "worst_clearance": 0.011784023642539977
+   }
+  }
+ },
+ "eval/2d_E": {
+  "n": 50,
+  "ours_safe": 50,
+  "ours_wilson": [
+   92.86523998213858,
+   99.99999999999999
+  ],
+  "tests": {
+   "Point-EC": {
+    "steps_p": 7.526228061894621e-10,
+    "steps_median_diff": 227.5,
+    "steps_mean_diff": 198.64,
+    "slower_trials": 50,
+    "faster_trials": 0,
+    "both_safe": 24,
+    "steps_median_diff_both_safe": 163.5,
+    "safe_p": 2.9802322387695312e-08,
+    "safe_only_ours": 26,
+    "safe_only_other": 0,
+    "success_p": 2.9802322387695312e-08,
+    "steps_p_bonf": 4.5157368371367726e-09,
+    "safe_p_bonf": 1.7881393432617188e-07,
+    "success_p_bonf": 1.7881393432617188e-07
+   },
+   "Orig-VEC": {
+    "steps_p": 1.0848338350344042e-09,
+    "steps_median_diff": 153.5,
+    "steps_mean_diff": 140.26,
+    "slower_trials": 49,
+    "faster_trials": 1,
+    "both_safe": 33,
+    "steps_median_diff_both_safe": 59.0,
+    "safe_p": 1.52587890625e-05,
+    "safe_only_ours": 17,
+    "safe_only_other": 0,
+    "success_p": 1.52587890625e-05,
+    "steps_p_bonf": 6.509003010206425e-09,
+    "safe_p_bonf": 9.1552734375e-05,
+    "success_p_bonf": 9.1552734375e-05
+   },
+   "KL-Footprint": {
+    "steps_p": 1.0960610933425233e-09,
+    "steps_median_diff": 246.0,
+    "steps_mean_diff": 226.76,
+    "slower_trials": 49,
+    "faster_trials": 0,
+    "both_safe": 5,
+    "steps_median_diff_both_safe": 17.0,
+    "safe_p": 5.684341886080802e-14,
+    "safe_only_ours": 45,
+    "safe_only_other": 0,
+    "success_p": 5.684341886080802e-14,
+    "steps_p_bonf": 6.5763665600551395e-09,
+    "safe_p_bonf": 3.410605131648481e-13,
+    "success_p_bonf": 3.410605131648481e-13
+   },
+   "HEDAC": {
+    "steps_p": 7.551804758280675e-10,
+    "steps_median_diff": 118.5,
+    "steps_mean_diff": 122.94,
+    "slower_trials": 50,
+    "faster_trials": 0,
+    "both_safe": 40,
+    "steps_median_diff_both_safe": 97.5,
+    "safe_p": 0.001953125,
+    "safe_only_ours": 10,
+    "safe_only_other": 0,
+    "success_p": 0.001953125,
+    "steps_p_bonf": 4.531082854968405e-09,
+    "safe_p_bonf": 0.01171875,
+    "success_p_bonf": 0.01171875
+   },
+   "NBV": {
+    "steps_p": 1.0920110842753712e-08,
+    "steps_median_diff": 25.5,
+    "steps_mean_diff": 31.08,
+    "slower_trials": 46,
+    "faster_trials": 3,
+    "both_safe": 50,
+    "steps_median_diff_both_safe": 25.5,
+    "safe_p": 1.0,
+    "safe_only_ours": 0,
+    "safe_only_other": 0,
+    "success_p": 1.0,
+    "steps_p_bonf": 6.552066505652227e-08,
+    "safe_p_bonf": 1.0,
+    "success_p_bonf": 1.0
+   },
+   "Bayes-Orig-VEC": {
+    "steps_p": 9.324073733617157e-10,
+    "steps_median_diff": 223.5,
+    "steps_mean_diff": 166.36,
+    "slower_trials": 49,
+    "faster_trials": 1,
+    "both_safe": 21,
+    "steps_median_diff_both_safe": 42.0,
+    "safe_p": 3.725290298461914e-09,
+    "safe_only_ours": 29,
+    "safe_only_other": 0,
+    "success_p": 3.725290298461914e-09,
+    "steps_p_bonf": 5.594444240170294e-09,
+    "safe_p_bonf": 2.2351741790771484e-08,
+    "success_p_bonf": 2.2351741790771484e-08
+   }
+  },
+  "speed": {
+   "Point-EC": {
+    "over_speed_pct": 0.05132723696929967,
+    "v_max": 0.4845840334892273,
+    "mean_speed": 0.23443018704652785,
+    "worst_clearance": 0.013292587399482726
+   },
+   "Orig-VEC": {
+    "over_speed_pct": 0.16272440984660796,
+    "v_max": 0.4766817092895508,
+    "mean_speed": 0.189676850438118,
+    "worst_clearance": 0.012243009209632873
+   },
+   "KL-Footprint": {
+    "over_speed_pct": 0.0,
+    "v_max": 0.4521811008453369,
+    "mean_speed": 0.04872442489489913,
+    "worst_clearance": 0.019987537562847137
+   },
+   "HEDAC": {
+    "over_speed_pct": 0.21621576725077432,
+    "v_max": 0.5063269734382629,
+    "mean_speed": 0.22422487929463386,
+    "worst_clearance": -0.0004907594621181496
+   },
+   "NBV": {
+    "over_speed_pct": 0.0,
+    "v_max": 0.4535359740257263,
+    "mean_speed": 0.23721997559070587,
+    "worst_clearance": 0.019586763381958007
+   },
+   "Bayes-Orig-VEC": {
+    "over_speed_pct": 0.0,
+    "v_max": 0.46265360713005066,
+    "mean_speed": 0.12567286048084497,
+    "worst_clearance": 0.0171255162358284
+   },
+   "Bayes-PVA-VEC": {
+    "over_speed_pct": 5.969787856368792,
+    "v_max": 0.5044562816619873,
+    "mean_speed": 0.3325229164958,
+    "worst_clearance": 0.01625016614794731
+   }
+  }
+ },
+ "eval/2d_F": {
+  "n": 50,
+  "ours_safe": 50,
+  "ours_wilson": [
+   92.86523998213858,
+   99.99999999999999
+  ],
+  "tests": {
+   "Point-EC": {
+    "steps_p": 7.309459671379368e-10,
+    "steps_median_diff": 240.0,
+    "steps_mean_diff": 235.92,
+    "slower_trials": 50,
+    "faster_trials": 0,
+    "both_safe": 1,
+    "steps_median_diff_both_safe": 100.0,
+    "safe_p": 3.552713678800501e-15,
+    "safe_only_ours": 49,
+    "safe_only_other": 0,
+    "success_p": 3.552713678800501e-15,
+    "steps_p_bonf": 4.3856758028276206e-09,
+    "safe_p_bonf": 2.1316282072803006e-14,
+    "success_p_bonf": 2.1316282072803006e-14
+   },
+   "Orig-VEC": {
+    "steps_p": 7.517719802882833e-10,
+    "steps_median_diff": 229.5,
+    "steps_mean_diff": 193.0,
+    "slower_trials": 50,
+    "faster_trials": 0,
+    "both_safe": 24,
+    "steps_median_diff_both_safe": 135.0,
+    "safe_p": 2.9802322387695312e-08,
+    "safe_only_ours": 26,
+    "safe_only_other": 0,
+    "success_p": 2.9802322387695312e-08,
+    "steps_p_bonf": 4.5106318817296995e-09,
+    "safe_p_bonf": 1.7881393432617188e-07,
+    "success_p_bonf": 1.7881393432617188e-07
+   },
+   "KL-Footprint": {
+    "steps_p": 7.299515330570721e-10,
+    "steps_median_diff": 240.0,
+    "steps_mean_diff": 238.68,
+    "slower_trials": 50,
+    "faster_trials": 0,
+    "both_safe": 0,
+    "steps_median_diff_both_safe": null,
+    "safe_p": 1.7763568394002505e-15,
+    "safe_only_ours": 50,
+    "safe_only_other": 0,
+    "success_p": 1.7763568394002505e-15,
+    "steps_p_bonf": 4.379709198342433e-09,
+    "safe_p_bonf": 1.0658141036401503e-14,
+    "success_p_bonf": 1.0658141036401503e-14
+   },
+   "HEDAC": {
+    "steps_p": 7.550097219539461e-10,
+    "steps_median_diff": 157.5,
+    "steps_mean_diff": 150.88,
+    "slower_trials": 50,
+    "faster_trials": 0,
+    "both_safe": 41,
+    "steps_median_diff_both_safe": 149.0,
+    "safe_p": 0.00390625,
+    "safe_only_ours": 9,
+    "safe_only_other": 0,
+    "success_p": 0.0078125,
+    "steps_p_bonf": 4.530058331723677e-09,
+    "safe_p_bonf": 0.0234375,
+    "success_p_bonf": 0.046875
+   },
+   "NBV": {
+    "steps_p": 1.731014643887447e-09,
+    "steps_median_diff": 46.0,
+    "steps_mean_diff": 47.14,
+    "slower_trials": 47,
+    "faster_trials": 1,
+    "both_safe": 50,
+    "steps_median_diff_both_safe": 46.0,
+    "safe_p": 1.0,
+    "safe_only_ours": 0,
+    "safe_only_other": 0,
+    "success_p": 1.0,
+    "steps_p_bonf": 1.0386087863324682e-08,
+    "safe_p_bonf": 1.0,
+    "success_p_bonf": 1.0
+   },
+   "Bayes-Orig-VEC": {
+    "steps_p": 7.342695432564762e-10,
+    "steps_median_diff": 239.5,
+    "steps_mean_diff": 238.24,
+    "slower_trials": 50,
+    "faster_trials": 0,
+    "both_safe": 2,
+    "steps_median_diff_both_safe": 230.5,
+    "safe_p": 7.105427357601002e-15,
+    "safe_only_ours": 48,
+    "safe_only_other": 0,
+    "success_p": 7.105427357601002e-15,
+    "steps_p_bonf": 4.405617259538857e-09,
+    "safe_p_bonf": 4.263256414560601e-14,
+    "success_p_bonf": 4.263256414560601e-14
+   }
+  },
+  "speed": {
+   "Point-EC": {
+    "over_speed_pct": 0.0,
+    "v_max": 0.47221091389656067,
+    "mean_speed": 0.09189383670687676,
+    "worst_clearance": 0.016315954774618148
+   },
+   "Orig-VEC": {
+    "over_speed_pct": 0.1813978741563403,
+    "v_max": 0.48882192373275757,
+    "mean_speed": 0.1485150398313999,
+    "worst_clearance": 0.01985792353749275
+   },
+   "KL-Footprint": {
+    "over_speed_pct": 0.0,
+    "v_max": 0.38759341835975647,
+    "mean_speed": 0.034678016975522044,
+    "worst_clearance": 0.03501295953989029
+   },
+   "HEDAC": {
+    "over_speed_pct": 1.0228271072229045,
+    "v_max": 0.49665841460227966,
+    "mean_speed": 0.19940565288066864,
+    "worst_clearance": -0.0003182040154933938
+   },
+   "NBV": {
+    "over_speed_pct": 0.0,
+    "v_max": 0.4528173506259918,
+    "mean_speed": 0.2415023636817932,
+    "worst_clearance": 0.01976271629333496
+   },
+   "Bayes-Orig-VEC": {
+    "over_speed_pct": 0.0,
+    "v_max": 0.4596443474292755,
+    "mean_speed": 0.05377169754356146,
+    "worst_clearance": 0.013034640848636626
+   },
+   "Bayes-PVA-VEC": {
+    "over_speed_pct": 2.24680820940282,
+    "v_max": 0.49148663878440857,
+    "mean_speed": 0.3266095018386841,
+    "worst_clearance": 0.02102944165468216
+   }
+  }
+ },
+ "ablation/2d_A": {
+  "n": 50,
+  "ours_safe": 50,
+  "ours_wilson": [
+   92.86523998213858,
+   99.99999999999999
+  ],
+  "tests": {
+   "Cosine basis": {
+    "steps_p": 7.534744968972034e-10,
+    "steps_median_diff": 142.5,
+    "steps_mean_diff": 132.96,
+    "slower_trials": 50,
+    "faster_trials": 0,
+    "both_safe": 34,
+    "steps_median_diff_both_safe": 90.0,
+    "safe_p": 3.0517578125e-05,
+    "safe_only_ours": 16,
+    "safe_only_other": 0,
+    "success_p": 3.0517578125e-05,
+    "steps_p_bonf": 3.767372484486017e-09,
+    "safe_p_bonf": 0.000152587890625,
+    "success_p_bonf": 0.000152587890625
+   },
+   "No visibility": {
+    "steps_p": 7.500729198134526e-10,
+    "steps_median_diff": 203.5,
+    "steps_mean_diff": 203.72,
+    "slower_trials": 50,
+    "faster_trials": 0,
+    "both_safe": 0,
+    "steps_median_diff_both_safe": null,
+    "safe_p": 1.7763568394002505e-15,
+    "safe_only_ours": 50,
+    "safe_only_other": 0,
+    "success_p": 1.7763568394002505e-15,
+    "steps_p_bonf": 3.750364599067263e-09,
+    "safe_p_bonf": 8.881784197001252e-15,
+    "success_p_bonf": 8.881784197001252e-15
+   },
+   "No ergodic term": {
+    "steps_p": 7.989548265729317e-10,
+    "steps_median_diff": 202.0,
+    "steps_mean_diff": 192.56,
+    "slower_trials": 49,
+    "faster_trials": 1,
+    "both_safe": 6,
+    "steps_median_diff_both_safe": 117.0,
+    "safe_p": 1.1368683772161603e-13,
+    "safe_only_ours": 44,
+    "safe_only_other": 0,
+    "success_p": 1.1368683772161603e-13,
+    "steps_p_bonf": 3.994774132864659e-09,
+    "safe_p_bonf": 5.684341886080801e-13,
+    "success_p_bonf": 5.684341886080801e-13
+   },
+   "No survival term": {
+    "steps_p": 9.057904604701287e-10,
+    "steps_median_diff": 144.0,
+    "steps_mean_diff": 139.24,
+    "slower_trials": 48,
+    "faster_trials": 2,
+    "both_safe": 36,
+    "steps_median_diff_both_safe": 115.5,
+    "safe_p": 0.0001220703125,
+    "safe_only_ours": 14,
+    "safe_only_other": 0,
+    "success_p": 0.0001220703125,
+    "steps_p_bonf": 4.528952302350644e-09,
+    "safe_p_bonf": 0.0006103515625,
+    "success_p_bonf": 0.0006103515625
+   },
+   "Horizon-only statistic": {
+    "steps_p": 0.781795820484295,
+    "steps_median_diff": 0.5,
+    "steps_mean_diff": 2.92,
+    "slower_trials": 25,
+    "faster_trials": 23,
+    "both_safe": 49,
+    "steps_median_diff_both_safe": 0.0,
+    "safe_p": 1.0,
+    "safe_only_ours": 1,
+    "safe_only_other": 0,
+    "success_p": 1.0,
+    "steps_p_bonf": 1.0,
+    "safe_p_bonf": 1.0,
+    "success_p_bonf": 1.0
+   }
+  },
+  "speed": {
+   "Bayes-PVA-VEC": {
+    "over_speed_pct": 0.3313019534821596,
+    "v_max": 0.4853515326976776,
+    "mean_speed": 0.23942866921424866,
+    "worst_clearance": 0.012648492157459258
+   },
+   "Cosine basis": {
+    "over_speed_pct": 0.4116280490688568,
+    "v_max": 0.5014374852180481,
+    "mean_speed": 0.18700930431485177,
+    "worst_clearance": 0.011984254270792007
+   },
+   "No visibility": {
+    "over_speed_pct": 0.0,
+    "v_max": 0.3576963245868683,
+    "mean_speed": 0.024738064291886984,
+    "worst_clearance": 0.017336889207363128
+   },
+   "No ergodic term": {
+    "over_speed_pct": 0.06976744186046512,
+    "v_max": 0.4800875186920166,
+    "mean_speed": 0.02665766325779259,
+    "worst_clearance": 0.017074129581451415
+   },
+   "No survival term": {
+    "over_speed_pct": 0.0,
+    "v_max": 0.46395343542099,
+    "mean_speed": 0.2160247054696083,
+    "worst_clearance": 0.019189140796661376
+   },
+   "Horizon-only statistic": {
+    "over_speed_pct": 0.48087436818887136,
+    "v_max": 0.48893553018569946,
+    "mean_speed": 0.22849133968353272,
+    "worst_clearance": 0.01508505180478096
+   }
+  }
+ },
+ "ablation/2d_B": {
+  "n": 50,
+  "ours_safe": 50,
+  "ours_wilson": [
+   92.86523998213858,
+   99.99999999999999
+  ],
+  "tests": {
+   "Cosine basis": {
+    "steps_p": 3.078927225460947e-06,
+    "steps_median_diff": 43.5,
+    "steps_mean_diff": 81.88,
+    "slower_trials": 40,
+    "faster_trials": 9,
+    "both_safe": 36,
+    "steps_median_diff_both_safe": 10.5,
+    "safe_p": 0.0001220703125,
+    "safe_only_ours": 14,
+    "safe_only_other": 0,
+    "success_p": 0.0001220703125,
+    "steps_p_bonf": 1.5394636127304737e-05,
+    "safe_p_bonf": 0.0006103515625,
+    "success_p_bonf": 0.0006103515625
+   },
+   "No visibility": {
+    "steps_p": 7.466851425618727e-10,
+    "steps_median_diff": 212.0,
+    "steps_mean_diff": 205.96,
+    "slower_trials": 50,
+    "faster_trials": 0,
+    "both_safe": 0,
+    "steps_median_diff_both_safe": null,
+    "safe_p": 1.7763568394002505e-15,
+    "safe_only_ours": 50,
+    "safe_only_other": 0,
+    "success_p": 1.7763568394002505e-15,
+    "steps_p_bonf": 3.7334257128093636e-09,
+    "safe_p_bonf": 8.881784197001252e-15,
+    "success_p_bonf": 8.881784197001252e-15
+   },
+   "No ergodic term": {
+    "steps_p": 7.958966957003152e-10,
+    "steps_median_diff": 210.5,
+    "steps_mean_diff": 190.36,
+    "slower_trials": 49,
+    "faster_trials": 1,
+    "both_safe": 6,
+    "steps_median_diff_both_safe": 71.5,
+    "safe_p": 1.1368683772161603e-13,
+    "safe_only_ours": 44,
+    "safe_only_other": 0,
+    "success_p": 1.1368683772161603e-13,
+    "steps_p_bonf": 3.979483478501576e-09,
+    "safe_p_bonf": 5.684341886080801e-13,
+    "success_p_bonf": 5.684341886080801e-13
+   },
+   "No survival term": {
+    "steps_p": 1.9817412897813305e-06,
+    "steps_median_diff": 33.5,
+    "steps_mean_diff": 28.24,
+    "slower_trials": 37,
+    "faster_trials": 12,
+    "both_safe": 50,
+    "steps_median_diff_both_safe": 33.5,
+    "safe_p": 1.0,
+    "safe_only_ours": 0,
+    "safe_only_other": 0,
+    "success_p": 1.0,
+    "steps_p_bonf": 9.908706448906652e-06,
+    "safe_p_bonf": 1.0,
+    "success_p_bonf": 1.0
+   },
+   "Horizon-only statistic": {
+    "steps_p": 2.8590507648877464e-06,
+    "steps_median_diff": 20.0,
+    "steps_mean_diff": 49.26,
+    "slower_trials": 43,
+    "faster_trials": 6,
+    "both_safe": 43,
+    "steps_median_diff_both_safe": 16.0,
+    "safe_p": 0.015625,
+    "safe_only_ours": 7,
+    "safe_only_other": 0,
+    "success_p": 0.015625,
+    "steps_p_bonf": 1.4295253824438733e-05,
+    "safe_p_bonf": 0.078125,
+    "success_p_bonf": 0.078125
+   }
+  },
+  "speed": {
+   "Bayes-PVA-VEC": {
+    "over_speed_pct": 0.25959698315374413,
+    "v_max": 0.5091256499290466,
+    "mean_speed": 0.24560616940259933,
+    "worst_clearance": 0.017650763541460036
+   },
+   "Cosine basis": {
+    "over_speed_pct": 0.22491362657738495,
+    "v_max": 0.48330143094062805,
+    "mean_speed": 0.16189834900200367,
+    "worst_clearance": 0.013126044571399688
+   },
+   "No visibility": {
+    "over_speed_pct": 0.0,
+    "v_max": 0.4635610580444336,
+    "mean_speed": 0.035111913802102206,
+    "worst_clearance": 0.014865181446075439
+   },
+   "No ergodic term": {
+    "over_speed_pct": 0.030129366757273734,
+    "v_max": 0.47622010111808777,
+    "mean_speed": 0.07684764236211777,
+    "worst_clearance": 0.01670272186398506
+   },
+   "No survival term": {
+    "over_speed_pct": 0.01282051282051282,
+    "v_max": 0.4786439836025238,
+    "mean_speed": 0.22495305210351943,
+    "worst_clearance": 0.018273881673812865
+   },
+   "Horizon-only statistic": {
+    "over_speed_pct": 0.5747669153693804,
+    "v_max": 0.5105697512626648,
+    "mean_speed": 0.183862926363945,
+    "worst_clearance": 0.009958907067775725
+   }
+  }
+ },
+ "ablation/2d_C": {
+  "n": 50,
+  "ours_safe": 50,
+  "ours_wilson": [
+   92.86523998213858,
+   99.99999999999999
+  ],
+  "tests": {
+   "Cosine basis": {
+    "steps_p": 7.543270531852816e-10,
+    "steps_median_diff": 124.0,
+    "steps_mean_diff": 123.54,
+    "slower_trials": 50,
+    "faster_trials": 0,
+    "both_safe": 34,
+    "steps_median_diff_both_safe": 71.0,
+    "safe_p": 3.0517578125e-05,
+    "safe_only_ours": 16,
+    "safe_only_other": 0,
+    "success_p": 3.0517578125e-05,
+    "steps_p_bonf": 3.7716352659264075e-09,
+    "safe_p_bonf": 0.000152587890625,
+    "success_p_bonf": 0.000152587890625
+   },
+   "No visibility": {
+    "steps_p": 7.302828759574876e-10,
+    "steps_median_diff": 208.0,
+    "steps_mean_diff": 208.88,
+    "slower_trials": 50,
+    "faster_trials": 0,
+    "both_safe": 0,
+    "steps_median_diff_both_safe": null,
+    "safe_p": 1.7763568394002505e-15,
+    "safe_only_ours": 50,
+    "safe_only_other": 0,
+    "success_p": 1.7763568394002505e-15,
+    "steps_p_bonf": 3.6514143797874377e-09,
+    "safe_p_bonf": 8.881784197001252e-15,
+    "success_p_bonf": 8.881784197001252e-15
+   },
+   "No ergodic term": {
+    "steps_p": 7.302828759574876e-10,
+    "steps_median_diff": 208.0,
+    "steps_mean_diff": 208.88,
+    "slower_trials": 50,
+    "faster_trials": 0,
+    "both_safe": 0,
+    "steps_median_diff_both_safe": null,
+    "safe_p": 1.7763568394002505e-15,
+    "safe_only_ours": 50,
+    "safe_only_other": 0,
+    "success_p": 1.7763568394002505e-15,
+    "steps_p_bonf": 3.6514143797874377e-09,
+    "safe_p_bonf": 8.881784197001252e-15,
+    "success_p_bonf": 8.881784197001252e-15
+   },
+   "No survival term": {
+    "steps_p": 0.2524879313319599,
+    "steps_median_diff": -6.0,
+    "steps_mean_diff": 9.38,
+    "slower_trials": 12,
+    "faster_trials": 36,
+    "both_safe": 49,
+    "steps_median_diff_both_safe": -6.0,
+    "safe_p": 1.0,
+    "safe_only_ours": 1,
+    "safe_only_other": 0,
+    "success_p": 1.0,
+    "steps_p_bonf": 1.0,
+    "safe_p_bonf": 1.0,
+    "success_p_bonf": 1.0
+   },
+   "Horizon-only statistic": {
+    "steps_p": 5.559008514811787e-10,
+    "steps_median_diff": 4.0,
+    "steps_mean_diff": 4.14,
+    "slower_trials": 50,
+    "faster_trials": 0,
+    "both_safe": 50,
+    "steps_median_diff_both_safe": 4.0,
+    "safe_p": 1.0,
+    "safe_only_ours": 0,
+    "safe_only_other": 0,
+    "success_p": 1.0,
+    "steps_p_bonf": 2.7795042574058935e-09,
+    "safe_p_bonf": 1.0,
+    "success_p_bonf": 1.0
+   }
+  },
+  "speed": {
+   "Bayes-PVA-VEC": {
+    "over_speed_pct": 0.1330605933358931,
+    "v_max": 0.4761391580104828,
+    "mean_speed": 0.33910534143447874,
+    "worst_clearance": 0.019535220265388488
+   },
+   "Cosine basis": {
+    "over_speed_pct": 0.33270852635930004,
+    "v_max": 0.49948665499687195,
+    "mean_speed": 0.21261575505137442,
+    "worst_clearance": 0.016057233363389968
+   },
+   "No visibility": {
+    "over_speed_pct": 0.0,
+    "v_max": 0.3703480064868927,
+    "mean_speed": 0.008279523483943195,
+    "worst_clearance": 0.023337467610836028
+   },
+   "No ergodic term": {
+    "over_speed_pct": 0.0,
+    "v_max": 0.37763017416000366,
+    "mean_speed": 0.011982839927077294,
+    "worst_clearance": 0.020003619641065597
+   },
+   "No survival term": {
+    "over_speed_pct": 0.0,
+    "v_max": 0.4656815230846405,
+    "mean_speed": 0.33135668218135833,
+    "worst_clearance": 0.01579840764403343
+   },
+   "Horizon-only statistic": {
+    "over_speed_pct": 0.3453324891932133,
+    "v_max": 0.4815942049026489,
+    "mean_speed": 0.33558739483356476,
+    "worst_clearance": 0.019516675770282745
+   }
+  }
+ },
+ "ablation/2d_D": {
+  "n": 50,
+  "ours_safe": 50,
+  "ours_wilson": [
+   92.86523998213858,
+   99.99999999999999
+  ],
+  "tests": {
+   "Cosine basis": {
+    "steps_p": 0.7275795287839661,
+    "steps_median_diff": 3.0,
+    "steps_mean_diff": -3.24,
+    "slower_trials": 30,
+    "faster_trials": 19,
+    "both_safe": 50,
+    "steps_median_diff_both_safe": 3.0,
+    "safe_p": 1.0,
+    "safe_only_ours": 0,
+    "safe_only_other": 0,
+    "success_p": 1.0,
+    "steps_p_bonf": 1.0,
+    "safe_p_bonf": 1.0,
+    "success_p_bonf": 1.0
+   },
+   "No visibility": {
+    "steps_p": 8.009392351168735e-10,
+    "steps_median_diff": 234.5,
+    "steps_mean_diff": 219.6,
+    "slower_trials": 49,
+    "faster_trials": 1,
+    "both_safe": 2,
+    "steps_median_diff_both_safe": 118.5,
+    "safe_p": 7.105427357601002e-15,
+    "safe_only_ours": 48,
+    "safe_only_other": 0,
+    "success_p": 7.105427357601002e-15,
+    "steps_p_bonf": 4.004696175584367e-09,
+    "safe_p_bonf": 3.552713678800501e-14,
+    "success_p_bonf": 3.552713678800501e-14
+   },
+   "No ergodic term": {
+    "steps_p": 5.3571990645236994e-09,
+    "steps_median_diff": 61.0,
+    "steps_mean_diff": 90.62,
+    "slower_trials": 46,
+    "faster_trials": 4,
+    "both_safe": 36,
+    "steps_median_diff_both_safe": 25.0,
+    "safe_p": 0.0001220703125,
+    "safe_only_ours": 14,
+    "safe_only_other": 0,
+    "success_p": 0.0001220703125,
+    "steps_p_bonf": 2.67859953226185e-08,
+    "safe_p_bonf": 0.0006103515625,
+    "success_p_bonf": 0.0006103515625
+   },
+   "No survival term": {
+    "steps_p": 0.09466641131653862,
+    "steps_median_diff": 2.0,
+    "steps_mean_diff": 16.78,
+    "slower_trials": 26,
+    "faster_trials": 23,
+    "both_safe": 50,
+    "steps_median_diff_both_safe": 2.0,
+    "safe_p": 1.0,
+    "safe_only_ours": 0,
+    "safe_only_other": 0,
+    "success_p": 1.0,
+    "steps_p_bonf": 0.4733320565826931,
+    "safe_p_bonf": 1.0,
+    "success_p_bonf": 1.0
+   },
+   "Horizon-only statistic": {
+    "steps_p": 0.2174974443251818,
+    "steps_median_diff": 7.0,
+    "steps_mean_diff": -1.66,
+    "slower_trials": 33,
+    "faster_trials": 14,
+    "both_safe": 50,
+    "steps_median_diff_both_safe": 7.0,
+    "safe_p": 1.0,
+    "safe_only_ours": 0,
+    "safe_only_other": 0,
+    "success_p": 1.0,
+    "steps_p_bonf": 1.0,
+    "safe_p_bonf": 1.0,
+    "success_p_bonf": 1.0
+   }
+  },
+  "speed": {
+   "Bayes-PVA-VEC": {
+    "over_speed_pct": 1.1441425086449168,
+    "v_max": 0.5109915137290955,
+    "mean_speed": 0.279122853577137,
+    "worst_clearance": 0.011784023642539977
+   },
+   "Cosine basis": {
+    "over_speed_pct": 0.7818471707408342,
+    "v_max": 0.5182947516441345,
+    "mean_speed": 0.2605999305844307,
+    "worst_clearance": 0.013951993584632873
+   },
+   "No visibility": {
+    "over_speed_pct": 0.046511627906976744,
+    "v_max": 0.46719983220100403,
+    "mean_speed": 0.042074615880846974,
+    "worst_clearance": 0.013152590990066527
+   },
+   "No ergodic term": {
+    "over_speed_pct": 0.12040006486379275,
+    "v_max": 0.47991305589675903,
+    "mean_speed": 0.1596220939233899,
+    "worst_clearance": 0.008869542777538299
+   },
+   "No survival term": {
+    "over_speed_pct": 0.26319797235242504,
+    "v_max": 0.48490145802497864,
+    "mean_speed": 0.27650794357061387,
+    "worst_clearance": 0.013353447467088699
+   },
+   "Horizon-only statistic": {
+    "over_speed_pct": 1.4392165387643892,
+    "v_max": 0.5053467154502869,
+    "mean_speed": 0.2730195224285126,
+    "worst_clearance": 0.011270551979541778
+   }
+  }
+ },
+ "ablation/2d_E": {
+  "n": 50,
+  "ours_safe": 50,
+  "ours_wilson": [
+   92.86523998213858,
+   99.99999999999999
+  ],
+  "tests": {
+   "Cosine basis": {
+    "steps_p": 0.022543072638799084,
+    "steps_median_diff": 2.0,
+    "steps_mean_diff": 23.5,
+    "slower_trials": 31,
+    "faster_trials": 15,
+    "both_safe": 46,
+    "steps_median_diff_both_safe": 1.0,
+    "safe_p": 0.125,
+    "safe_only_ours": 4,
+    "safe_only_other": 0,
+    "success_p": 0.125,
+    "steps_p_bonf": 0.11271536319399542,
+    "safe_p_bonf": 0.625,
+    "success_p_bonf": 0.625
+   },
+   "No visibility": {
+    "steps_p": 7.465161150596747e-10,
+    "steps_median_diff": 246.5,
+    "steps_mean_diff": 241.04,
+    "slower_trials": 50,
+    "faster_trials": 0,
+    "both_safe": 1,
+    "steps_median_diff_both_safe": 155.0,
+    "safe_p": 3.552713678800501e-15,
+    "safe_only_ours": 49,
+    "safe_only_other": 0,
+    "success_p": 3.552713678800501e-15,
+    "steps_p_bonf": 3.732580575298373e-09,
+    "safe_p_bonf": 1.7763568394002505e-14,
+    "success_p_bonf": 1.7763568394002505e-14
+   },
+   "No ergodic term": {
+    "steps_p": 1.3714042454815272e-08,
+    "steps_median_diff": 39.0,
+    "steps_mean_diff": 90.32,
+    "slower_trials": 46,
+    "faster_trials": 4,
+    "both_safe": 35,
+    "steps_median_diff_both_safe": 13.0,
+    "safe_p": 6.103515625e-05,
+    "safe_only_ours": 15,
+    "safe_only_other": 0,
+    "success_p": 6.103515625e-05,
+    "steps_p_bonf": 6.857021227407636e-08,
+    "safe_p_bonf": 0.00030517578125,
+    "success_p_bonf": 0.00030517578125
+   },
+   "No survival term": {
+    "steps_p": 6.531718882337309e-06,
+    "steps_median_diff": 22.0,
+    "steps_mean_diff": 22.94,
+    "slower_trials": 38,
+    "faster_trials": 10,
+    "both_safe": 50,
+    "steps_median_diff_both_safe": 22.0,
+    "safe_p": 1.0,
+    "safe_only_ours": 0,
+    "safe_only_other": 0,
+    "success_p": 1.0,
+    "steps_p_bonf": 3.2658594411686543e-05,
+    "safe_p_bonf": 1.0,
+    "success_p_bonf": 1.0
+   },
+   "Horizon-only statistic": {
+    "steps_p": 0.004919847239268388,
+    "steps_median_diff": 4.0,
+    "steps_mean_diff": 11.28,
+    "slower_trials": 38,
+    "faster_trials": 10,
+    "both_safe": 48,
+    "steps_median_diff_both_safe": 3.5,
+    "safe_p": 0.5,
+    "safe_only_ours": 2,
+    "safe_only_other": 0,
+    "success_p": 0.5,
+    "steps_p_bonf": 0.02459923619634194,
+    "safe_p_bonf": 1.0,
+    "success_p_bonf": 1.0
+   }
+  },
+  "speed": {
+   "Bayes-PVA-VEC": {
+    "over_speed_pct": 5.969787856368792,
+    "v_max": 0.5044562816619873,
+    "mean_speed": 0.3325229164958,
+    "worst_clearance": 0.01625016614794731
+   },
+   "Cosine basis": {
+    "over_speed_pct": 6.832290650458334,
+    "v_max": 0.5641396641731262,
+    "mean_speed": 0.30908566892147066,
+    "worst_clearance": 0.012034180611371993
+   },
+   "No visibility": {
+    "over_speed_pct": 0.03322259136212624,
+    "v_max": 0.4762987792491913,
+    "mean_speed": 0.0515943842753768,
+    "worst_clearance": 0.01431627482175827
+   },
+   "No ergodic term": {
+    "over_speed_pct": 0.7842911747957633,
+    "v_max": 0.5052024126052856,
+    "mean_speed": 0.17984754286007956,
+    "worst_clearance": 0.018744572103023528
+   },
+   "No survival term": {
+    "over_speed_pct": 0.0,
+    "v_max": 0.46768608689308167,
+    "mean_speed": 0.3062793999910355,
+    "worst_clearance": 0.019846341609954833
+   },
+   "Horizon-only statistic": {
+    "over_speed_pct": 5.02368954368012,
+    "v_max": 0.4912813603878021,
+    "mean_speed": 0.3053203373402357,
+    "worst_clearance": 0.01772065371274948
+   }
+  }
+ },
+ "ablation/2d_F": {
+  "n": 50,
+  "ours_safe": 50,
+  "ours_wilson": [
+   92.86523998213858,
+   99.99999999999999
+  ],
+  "tests": {
+   "Cosine basis": {
+    "steps_p": 7.327722577054132e-10,
+    "steps_median_diff": 238.0,
+    "steps_mean_diff": 229.46,
+    "slower_trials": 50,
+    "faster_trials": 0,
+    "both_safe": 11,
+    "steps_median_diff_both_safe": 226.0,
+    "safe_p": 3.637978807091713e-12,
+    "safe_only_ours": 39,
+    "safe_only_other": 0,
+    "success_p": 3.637978807091713e-12,
+    "steps_p_bonf": 3.663861288527066e-09,
+    "safe_p_bonf": 1.8189894035458565e-11,
+    "success_p_bonf": 1.8189894035458565e-11
+   },
+   "No visibility": {
+    "steps_p": 1.0760699232217759e-09,
+    "steps_median_diff": 239.5,
+    "steps_mean_diff": 233.8,
+    "slower_trials": 49,
+    "faster_trials": 0,
+    "both_safe": 1,
+    "steps_median_diff_both_safe": 0.0,
+    "safe_p": 3.552713678800501e-15,
+    "safe_only_ours": 49,
+    "safe_only_other": 0,
+    "success_p": 3.552713678800501e-15,
+    "steps_p_bonf": 5.380349616108879e-09,
+    "safe_p_bonf": 1.7763568394002505e-14,
+    "success_p_bonf": 1.7763568394002505e-14
+   },
+   "No ergodic term": {
+    "steps_p": 9.265820725438505e-10,
+    "steps_median_diff": 234.5,
+    "steps_mean_diff": 167.8,
+    "slower_trials": 48,
+    "faster_trials": 2,
+    "both_safe": 20,
+    "steps_median_diff_both_safe": 42.5,
+    "safe_p": 1.862645149230957e-09,
+    "safe_only_ours": 30,
+    "safe_only_other": 0,
+    "success_p": 1.862645149230957e-09,
+    "steps_p_bonf": 4.632910362719252e-09,
+    "safe_p_bonf": 9.313225746154785e-09,
+    "success_p_bonf": 9.313225746154785e-09
+   },
+   "No survival term": {
+    "steps_p": 1.2993734260717952e-09,
+    "steps_median_diff": 37.5,
+    "steps_mean_diff": 41.96,
+    "slower_trials": 47,
+    "faster_trials": 3,
+    "both_safe": 50,
+    "steps_median_diff_both_safe": 37.5,
+    "safe_p": 1.0,
+    "safe_only_ours": 0,
+    "safe_only_other": 0,
+    "success_p": 1.0,
+    "steps_p_bonf": 6.496867130358976e-09,
+    "safe_p_bonf": 1.0,
+    "success_p_bonf": 1.0
+   },
+   "Horizon-only statistic": {
+    "steps_p": 1.1697432407050088e-08,
+    "steps_median_diff": 5.0,
+    "steps_mean_diff": 7.8,
+    "slower_trials": 49,
+    "faster_trials": 1,
+    "both_safe": 50,
+    "steps_median_diff_both_safe": 5.0,
+    "safe_p": 1.0,
+    "safe_only_ours": 0,
+    "safe_only_other": 0,
+    "success_p": 1.0,
+    "steps_p_bonf": 5.848716203525044e-08,
+    "safe_p_bonf": 1.0,
+    "success_p_bonf": 1.0
+   }
+  },
+  "speed": {
+   "Bayes-PVA-VEC": {
+    "over_speed_pct": 2.24680820940282,
+    "v_max": 0.49148663878440857,
+    "mean_speed": 0.3266095018386841,
+    "worst_clearance": 0.02102944165468216
+   },
+   "Cosine basis": {
+    "over_speed_pct": 0.26247291397067773,
+    "v_max": 0.48718878626823425,
+    "mean_speed": 0.10507548913359642,
+    "worst_clearance": 0.011273833960294723
+   },
+   "No visibility": {
+    "over_speed_pct": 0.046511627906976744,
+    "v_max": 0.4825640916824341,
+    "mean_speed": 0.05825006851926446,
+    "worst_clearance": 0.018354251086711883
+   },
+   "No ergodic term": {
+    "over_speed_pct": 0.0,
+    "v_max": 0.4692958891391754,
+    "mean_speed": 0.09313086524663959,
+    "worst_clearance": 0.021029978096485137
+   },
+   "No survival term": {
+    "over_speed_pct": 0.18809141081943323,
+    "v_max": 0.4830061197280884,
+    "mean_speed": 0.33978723764419555,
+    "worst_clearance": 0.013633715957403182
+   },
+   "Horizon-only statistic": {
+    "over_speed_pct": 3.152026953020902,
+    "v_max": 0.5088563561439514,
+    "mean_speed": 0.31554689347743986,
+    "worst_clearance": 0.012873555570840835
+   }
+  }
+ },
+ "repeat/2d": {
+  "n": 50,
+  "first": {
+   "success": 50,
+   "safe": 50,
+   "steps_median": 96.5
+  },
+  "second": {
+   "success": 50,
+   "safe": 50,
+   "steps_median": 96.5,
+   "collisions": 0
+  },
+  "identical_trials": 50,
+  "outcome_changed": 0,
+  "median_abs_step_diff": 0.0
+ },
+ "eval/3d_A": {
+  "n": 50,
+  "ours_safe": 50,
+  "ours_wilson": [
+   92.86523998213858,
+   99.99999999999999
+  ],
+  "tests": {
+   "Point-EC": {
+    "steps_p": 1.8085229447025616e-09,
+    "steps_median_diff": 149.0,
+    "steps_mean_diff": 146.28,
+    "slower_trials": 47,
+    "faster_trials": 3,
+    "both_safe": 39,
+    "steps_median_diff_both_safe": 105.0,
+    "safe_p": 0.0009765625,
+    "safe_only_ours": 11,
+    "safe_only_other": 0,
+    "success_p": 0.0009765625,
+    "steps_p_bonf": 1.085113766821537e-08,
+    "safe_p_bonf": 0.005859375,
+    "success_p_bonf": 0.005859375
+   },
+   "Orig-VEC": {
+    "steps_p": 9.053846214817168e-10,
+    "steps_median_diff": 246.0,
+    "steps_mean_diff": 230.02,
+    "slower_trials": 48,
+    "faster_trials": 2,
+    "both_safe": 22,
+    "steps_median_diff_both_safe": 188.0,
+    "safe_p": 7.450580596923828e-09,
+    "safe_only_ours": 28,
+    "safe_only_other": 0,
+    "success_p": 7.450580596923828e-09,
+    "steps_p_bonf": 5.432307728890301e-09,
+    "safe_p_bonf": 4.470348358154297e-08,
+    "success_p_bonf": 4.470348358154297e-08
+   },
+   "KL-Footprint": {
+    "steps_p": 1.1801240090937102e-09,
+    "steps_median_diff": 126.0,
+    "steps_mean_diff": 148.1,
+    "slower_trials": 48,
+    "faster_trials": 1,
+    "both_safe": 42,
+    "steps_median_diff_both_safe": 98.5,
+    "safe_p": 0.0078125,
+    "safe_only_ours": 8,
+    "safe_only_other": 0,
+    "success_p": 0.0078125,
+    "steps_p_bonf": 7.080744054562261e-09,
+    "safe_p_bonf": 0.046875,
+    "success_p_bonf": 0.046875
+   },
+   "HEDAC": {
+    "steps_p": 6.536450554999644e-07,
+    "steps_median_diff": 55.0,
+    "steps_mean_diff": 82.72,
+    "slower_trials": 38,
+    "faster_trials": 10,
+    "both_safe": 46,
+    "steps_median_diff_both_safe": 52.0,
+    "safe_p": 0.125,
+    "safe_only_ours": 4,
+    "safe_only_other": 0,
+    "success_p": 0.125,
+    "steps_p_bonf": 3.921870332999787e-06,
+    "safe_p_bonf": 0.75,
+    "success_p_bonf": 0.75
+   },
+   "NBV": {
+    "steps_p": 0.0007062595349570423,
+    "steps_median_diff": 23.5,
+    "steps_mean_diff": 35.18,
+    "slower_trials": 33,
+    "faster_trials": 16,
+    "both_safe": 50,
+    "steps_median_diff_both_safe": 23.5,
+    "safe_p": 1.0,
+    "safe_only_ours": 0,
+    "safe_only_other": 0,
+    "success_p": 1.0,
+    "steps_p_bonf": 0.004237557209742254,
+    "safe_p_bonf": 1.0,
+    "success_p_bonf": 1.0
+   },
+   "Bayes-Orig-VEC": {
+    "steps_p": 7.514318919004358e-10,
+    "steps_median_diff": 306.0,
+    "steps_mean_diff": 294.24,
+    "slower_trials": 50,
+    "faster_trials": 0,
+    "both_safe": 0,
+    "steps_median_diff_both_safe": null,
+    "safe_p": 1.7763568394002505e-15,
+    "safe_only_ours": 50,
+    "safe_only_other": 0,
+    "success_p": 1.7763568394002505e-15,
+    "steps_p_bonf": 4.508591351402614e-09,
+    "safe_p_bonf": 1.0658141036401503e-14,
+    "success_p_bonf": 1.0658141036401503e-14
+   }
+  },
+  "speed": {
+   "Point-EC": {
+    "over_speed_pct": 0.261593492009963,
+    "v_max": 0.6075467467308044,
+    "mean_speed": 0.35149349212646486,
+    "worst_clearance": 0.020008915692567825
+   },
+   "Orig-VEC": {
+    "over_speed_pct": 0.0,
+    "v_max": 0.5515466928482056,
+    "mean_speed": 0.19093567430973052,
+    "worst_clearance": 0.029762697994709014
+   },
+   "KL-Footprint": {
+    "over_speed_pct": 0.8463789428097507,
+    "v_max": 0.5789040327072144,
+    "mean_speed": 0.21947645485401154,
+    "worst_clearance": 0.026417219668626785
+   },
+   "HEDAC": {
+    "over_speed_pct": 1.5363316045601336,
+    "v_max": 0.6015734672546387,
+    "mean_speed": 0.38107321500778196,
+    "worst_clearance": 0.018683677196502685
+   },
+   "NBV": {
+    "over_speed_pct": 0.0,
+    "v_max": 0.5549238324165344,
+    "mean_speed": 0.3505474603176117,
+    "worst_clearance": 0.02752601507306099
+   },
+   "Bayes-Orig-VEC": {
+    "over_speed_pct": 0.0,
+    "v_max": 0.5543672442436218,
+    "mean_speed": 0.1239852000772953,
+    "worst_clearance": 0.02970380115509033
+   },
+   "Bayes-PVA-VEC": {
+    "over_speed_pct": 0.18092584283813887,
+    "v_max": 0.575419008731842,
+    "mean_speed": 0.31541352182626725,
+    "worst_clearance": 0.023734731256961822
+   }
+  },
+  "by_start": {
+   "low start": {
+    "Point-EC": {
+     "n": 25,
+     "safe": 18,
+     "steps_median": 241.0
+    },
+    "Orig-VEC": {
+     "n": 25,
+     "safe": 12,
+     "steps_median": 400.0
+    },
+    "KL-Footprint": {
+     "n": 25,
+     "safe": 21,
+     "steps_median": 264.0
+    },
+    "HEDAC": {
+     "n": 25,
+     "safe": 25,
+     "steps_median": 140.0
+    },
+    "NBV": {
+     "n": 25,
+     "safe": 25,
+     "steps_median": 112.0
+    },
+    "Bayes-Orig-VEC": {
+     "n": 25,
+     "safe": 0,
+     "steps_median": 400.0
+    },
+    "Bayes-PVA-VEC": {
+     "n": 25,
+     "safe": 25,
+     "steps_median": 87.0
+    }
+   },
+   "high start": {
+    "Point-EC": {
+     "n": 25,
+     "safe": 21,
+     "steps_median": 242.0
+    },
+    "Orig-VEC": {
+     "n": 25,
+     "safe": 10,
+     "steps_median": 400.0
+    },
+    "KL-Footprint": {
+     "n": 25,
+     "safe": 21,
+     "steps_median": 241.0
+    },
+    "HEDAC": {
+     "n": 25,
+     "safe": 21,
+     "steps_median": 219.0
+    },
+    "NBV": {
+     "n": 25,
+     "safe": 25,
+     "steps_median": 152.0
+    },
+    "Bayes-Orig-VEC": {
+     "n": 25,
+     "safe": 0,
+     "steps_median": 400.0
+    },
+    "Bayes-PVA-VEC": {
+     "n": 25,
+     "safe": 25,
+     "steps_median": 110.0
+    }
+   }
+  }
+ },
+ "eval/3d_B": {
+  "n": 50,
+  "ours_safe": 50,
+  "ours_wilson": [
+   92.86523998213858,
+   99.99999999999999
+  ],
+  "tests": {
+   "Point-EC": {
+    "steps_p": 1.2553372862856003e-09,
+    "steps_median_diff": 165.0,
+    "steps_mean_diff": 160.68,
+    "slower_trials": 48,
+    "faster_trials": 1,
+    "both_safe": 27,
+    "steps_median_diff_both_safe": 94.0,
+    "safe_p": 2.384185791015625e-07,
+    "safe_only_ours": 23,
+    "safe_only_other": 0,
+    "success_p": 2.384185791015625e-07,
+    "steps_p_bonf": 7.532023717713601e-09,
+    "safe_p_bonf": 1.430511474609375e-06,
+    "success_p_bonf": 1.430511474609375e-06
+   },
+   "Orig-VEC": {
+    "steps_p": 7.551804758280675e-10,
+    "steps_median_diff": 214.5,
+    "steps_mean_diff": 205.5,
+    "slower_trials": 50,
+    "faster_trials": 0,
+    "both_safe": 12,
+    "steps_median_diff_both_safe": 144.5,
+    "safe_p": 7.275957614183426e-12,
+    "safe_only_ours": 38,
+    "safe_only_other": 0,
+    "success_p": 7.275957614183426e-12,
+    "steps_p_bonf": 4.531082854968405e-09,
+    "safe_p_bonf": 4.3655745685100555e-11,
+    "success_p_bonf": 4.3655745685100555e-11
+   },
+   "KL-Footprint": {
+    "steps_p": 4.010101089272243e-09,
+    "steps_median_diff": 155.0,
+    "steps_mean_diff": 149.82,
+    "slower_trials": 46,
+    "faster_trials": 4,
+    "both_safe": 32,
+    "steps_median_diff_both_safe": 115.5,
+    "safe_p": 7.62939453125e-06,
+    "safe_only_ours": 18,
+    "safe_only_other": 0,
+    "success_p": 7.62939453125e-06,
+    "steps_p_bonf": 2.406060653563346e-08,
+    "safe_p_bonf": 4.57763671875e-05,
+    "success_p_bonf": 4.57763671875e-05
+   },
+   "HEDAC": {
+    "steps_p": 0.012575280342384141,
+    "steps_median_diff": 25.0,
+    "steps_mean_diff": 41.3,
+    "slower_trials": 32,
+    "faster_trials": 18,
+    "both_safe": 43,
+    "steps_median_diff_both_safe": 15.0,
+    "safe_p": 0.015625,
+    "safe_only_ours": 7,
+    "safe_only_other": 0,
+    "success_p": 0.015625,
+    "steps_p_bonf": 0.07545168205430484,
+    "safe_p_bonf": 0.09375,
+    "success_p_bonf": 0.09375
+   },
+   "NBV": {
+    "steps_p": 0.24853805910521753,
+    "steps_median_diff": 8.5,
+    "steps_mean_diff": 22.24,
+    "slower_trials": 27,
+    "faster_trials": 22,
+    "both_safe": 45,
+    "steps_median_diff_both_safe": 0.0,
+    "safe_p": 0.0625,
+    "safe_only_ours": 5,
+    "safe_only_other": 0,
+    "success_p": 0.0625,
+    "steps_p_bonf": 1.0,
+    "safe_p_bonf": 0.375,
+    "success_p_bonf": 0.375
+   },
+   "Bayes-Orig-VEC": {
+    "steps_p": 7.550097219539461e-10,
+    "steps_median_diff": 253.0,
+    "steps_mean_diff": 231.96,
+    "slower_trials": 50,
+    "faster_trials": 0,
+    "both_safe": 0,
+    "steps_median_diff_both_safe": null,
+    "safe_p": 1.7763568394002505e-15,
+    "safe_only_ours": 50,
+    "safe_only_other": 0,
+    "success_p": 1.7763568394002505e-15,
+    "steps_p_bonf": 4.530058331723677e-09,
+    "safe_p_bonf": 1.0658141036401503e-14,
+    "success_p_bonf": 1.0658141036401503e-14
+   }
+  },
+  "speed": {
+   "Point-EC": {
+    "over_speed_pct": 0.27567047614637774,
+    "v_max": 0.5853061676025391,
+    "mean_speed": 0.3181101828813553,
+    "worst_clearance": 0.021857740014791488
+   },
+   "Orig-VEC": {
+    "over_speed_pct": 0.0,
+    "v_max": 0.5526108741760254,
+    "mean_speed": 0.18263898089528083,
+    "worst_clearance": 0.029971932649612426
+   },
+   "KL-Footprint": {
+    "over_speed_pct": 0.7400297988776549,
+    "v_max": 0.5743958353996277,
+    "mean_speed": 0.20470414504408838,
+    "worst_clearance": 0.02471406164765358
+   },
+   "HEDAC": {
+    "over_speed_pct": 1.3021055710191596,
+    "v_max": 0.6130384206771851,
+    "mean_speed": 0.33307254418730736,
+    "worst_clearance": 0.017575868993997573
+   },
+   "NBV": {
+    "over_speed_pct": 0.0,
+    "v_max": 0.5538966059684753,
+    "mean_speed": 0.2961281121149659,
+    "worst_clearance": 0.029196357011795043
+   },
+   "Bayes-Orig-VEC": {
+    "over_speed_pct": 0.0,
+    "v_max": 0.5541810989379883,
+    "mean_speed": 0.1254344569891691,
+    "worst_clearance": 0.029692308634519576
+   },
+   "Bayes-PVA-VEC": {
+    "over_speed_pct": 0.5454293227282697,
+    "v_max": 0.6126102805137634,
+    "mean_speed": 0.29308487951755524,
+    "worst_clearance": 0.02322828921675682
+   }
+  },
+  "by_start": {
+   "low start": {
+    "Point-EC": {
+     "n": 25,
+     "safe": 15,
+     "steps_median": 317.0
+    },
+    "Orig-VEC": {
+     "n": 25,
+     "safe": 7,
+     "steps_median": 400.0
+    },
+    "KL-Footprint": {
+     "n": 25,
+     "safe": 20,
+     "steps_median": 282.0
+    },
+    "HEDAC": {
+     "n": 25,
+     "safe": 21,
+     "steps_median": 163.0
+    },
+    "NBV": {
+     "n": 25,
+     "safe": 22,
+     "steps_median": 167.0
+    },
+    "Bayes-Orig-VEC": {
+     "n": 25,
+     "safe": 0,
+     "steps_median": 400.0
+    },
+    "Bayes-PVA-VEC": {
+     "n": 25,
+     "safe": 25,
+     "steps_median": 125.0
+    }
+   },
+   "high start": {
+    "Point-EC": {
+     "n": 25,
+     "safe": 12,
+     "steps_median": 400.0
+    },
+    "Orig-VEC": {
+     "n": 25,
+     "safe": 5,
+     "steps_median": 400.0
+    },
+    "KL-Footprint": {
+     "n": 25,
+     "safe": 12,
+     "steps_median": 400.0
+    },
+    "HEDAC": {
+     "n": 25,
+     "safe": 22,
+     "steps_median": 188.0
+    },
+    "NBV": {
+     "n": 25,
+     "safe": 23,
+     "steps_median": 153.0
+    },
+    "Bayes-Orig-VEC": {
+     "n": 25,
+     "safe": 0,
+     "steps_median": 400.0
+    },
+    "Bayes-PVA-VEC": {
+     "n": 25,
+     "safe": 25,
+     "steps_median": 176.0
+    }
+   }
+  }
+ },
+ "eval/3d_C": {
+  "n": 50,
+  "ours_safe": 50,
+  "ours_wilson": [
+   92.86523998213858,
+   99.99999999999999
+  ],
+  "tests": {
+   "Point-EC": {
+    "steps_p": 6.377377572691005e-09,
+    "steps_median_diff": 201.5,
+    "steps_mean_diff": 182.08,
+    "slower_trials": 47,
+    "faster_trials": 3,
+    "both_safe": 22,
+    "steps_median_diff_both_safe": 125.5,
+    "safe_p": 7.450580596923828e-09,
+    "safe_only_ours": 28,
+    "safe_only_other": 0,
+    "success_p": 7.450580596923828e-09,
+    "steps_p_bonf": 3.826426543614603e-08,
+    "safe_p_bonf": 4.470348358154297e-08,
+    "success_p_bonf": 4.470348358154297e-08
+   },
+   "Orig-VEC": {
+    "steps_p": 7.548390027588035e-10,
+    "steps_median_diff": 248.0,
+    "steps_mean_diff": 230.52,
+    "slower_trials": 50,
+    "faster_trials": 0,
+    "both_safe": 9,
+    "steps_median_diff_both_safe": 164.0,
+    "safe_p": 9.094947017729282e-13,
+    "safe_only_ours": 41,
+    "safe_only_other": 0,
+    "success_p": 9.094947017729282e-13,
+    "steps_p_bonf": 4.529034016552821e-09,
+    "safe_p_bonf": 5.4569682106375694e-12,
+    "success_p_bonf": 5.4569682106375694e-12
+   },
+   "KL-Footprint": {
+    "steps_p": 1.1890953465282987e-09,
+    "steps_median_diff": 148.0,
+    "steps_mean_diff": 153.56,
+    "slower_trials": 48,
+    "faster_trials": 2,
+    "both_safe": 41,
+    "steps_median_diff_both_safe": 143.0,
+    "safe_p": 0.00390625,
+    "safe_only_ours": 9,
+    "safe_only_other": 0,
+    "success_p": 0.00390625,
+    "steps_p_bonf": 7.134572079169792e-09,
+    "safe_p_bonf": 0.0234375,
+    "success_p_bonf": 0.0234375
+   },
+   "HEDAC": {
+    "steps_p": 0.0025656969062675143,
+    "steps_median_diff": 35.0,
+    "steps_mean_diff": 40.4,
+    "slower_trials": 34,
+    "faster_trials": 14,
+    "both_safe": 49,
+    "steps_median_diff_both_safe": 34.0,
+    "safe_p": 1.0,
+    "safe_only_ours": 1,
+    "safe_only_other": 0,
+    "success_p": 1.0,
+    "steps_p_bonf": 0.015394181437605086,
+    "safe_p_bonf": 1.0,
+    "success_p_bonf": 1.0
+   },
+   "NBV": {
+    "steps_p": 0.0015176525163508644,
+    "steps_median_diff": 38.0,
+    "steps_mean_diff": 49.56,
+    "slower_trials": 35,
+    "faster_trials": 15,
+    "both_safe": 43,
+    "steps_median_diff_both_safe": 25.0,
+    "safe_p": 0.015625,
+    "safe_only_ours": 7,
+    "safe_only_other": 0,
+    "success_p": 0.015625,
+    "steps_p_bonf": 0.009105915098105186,
+    "safe_p_bonf": 0.09375,
+    "success_p_bonf": 0.09375
+   },
+   "Bayes-Orig-VEC": {
+    "steps_p": 7.548390027588035e-10,
+    "steps_median_diff": 266.5,
+    "steps_mean_diff": 254.54,
+    "slower_trials": 50,
+    "faster_trials": 0,
+    "both_safe": 0,
+    "steps_median_diff_both_safe": null,
+    "safe_p": 1.7763568394002505e-15,
+    "safe_only_ours": 50,
+    "safe_only_other": 0,
+    "success_p": 1.7763568394002505e-15,
+    "steps_p_bonf": 4.529034016552821e-09,
+    "safe_p_bonf": 1.0658141036401503e-14,
+    "success_p_bonf": 1.0658141036401503e-14
+   }
+  },
+  "speed": {
+   "Point-EC": {
+    "over_speed_pct": 0.8631426947045342,
+    "v_max": 0.5947641730308533,
+    "mean_speed": 0.3210847580432892,
+    "worst_clearance": 0.01949630457162857
+   },
+   "Orig-VEC": {
+    "over_speed_pct": 0.0,
+    "v_max": 0.554385244846344,
+    "mean_speed": 0.1886477965116501,
+    "worst_clearance": 0.02991796064376831
+   },
+   "KL-Footprint": {
+    "over_speed_pct": 1.345896450576918,
+    "v_max": 0.5801361203193665,
+    "mean_speed": 0.22824044287204742,
+    "worst_clearance": 0.023842354893684387
+   },
+   "HEDAC": {
+    "over_speed_pct": 1.914863164937534,
+    "v_max": 0.6172205209732056,
+    "mean_speed": 0.39939348042011263,
+    "worst_clearance": 0.01974700543284416
+   },
+   "NBV": {
+    "over_speed_pct": 0.0,
+    "v_max": 0.5556154251098633,
+    "mean_speed": 0.31771182715892793,
+    "worst_clearance": 0.02847060713171959
+   },
+   "Bayes-Orig-VEC": {
+    "over_speed_pct": 0.0,
+    "v_max": 0.553484320640564,
+    "mean_speed": 0.10122010447084903,
+    "worst_clearance": 0.029730921268463134
+   },
+   "Bayes-PVA-VEC": {
+    "over_speed_pct": 0.5920945331352458,
+    "v_max": 0.610873818397522,
+    "mean_speed": 0.3607273054122925,
+    "worst_clearance": 0.01712726581096649
+   }
+  },
+  "by_start": {
+   "low start": {
+    "Point-EC": {
+     "n": 25,
+     "safe": 16,
+     "steps_median": 291.0
+    },
+    "Orig-VEC": {
+     "n": 25,
+     "safe": 9,
+     "steps_median": 400.0
+    },
+    "KL-Footprint": {
+     "n": 25,
+     "safe": 23,
+     "steps_median": 279.0
+    },
+    "HEDAC": {
+     "n": 25,
+     "safe": 25,
+     "steps_median": 166.0
+    },
+    "NBV": {
+     "n": 25,
+     "safe": 24,
+     "steps_median": 145.0
+    },
+    "Bayes-Orig-VEC": {
+     "n": 25,
+     "safe": 0,
+     "steps_median": 400.0
+    },
+    "Bayes-PVA-VEC": {
+     "n": 25,
+     "safe": 25,
+     "steps_median": 109.0
+    }
+   },
+   "high start": {
+    "Point-EC": {
+     "n": 25,
+     "safe": 6,
+     "steps_median": 400.0
+    },
+    "Orig-VEC": {
+     "n": 25,
+     "safe": 0,
+     "steps_median": 400.0
+    },
+    "KL-Footprint": {
+     "n": 25,
+     "safe": 18,
+     "steps_median": 326.0
+    },
+    "HEDAC": {
+     "n": 25,
+     "safe": 24,
+     "steps_median": 186.0
+    },
+    "NBV": {
+     "n": 25,
+     "safe": 19,
+     "steps_median": 187.0
+    },
+    "Bayes-Orig-VEC": {
+     "n": 25,
+     "safe": 0,
+     "steps_median": 400.0
+    },
+    "Bayes-PVA-VEC": {
+     "n": 25,
+     "safe": 25,
+     "steps_median": 148.0
+    }
+   }
+  }
+ },
+ "ablation/3d_A": {
+  "n": 50,
+  "ours_safe": 50,
+  "ours_wilson": [
+   92.86523998213858,
+   99.99999999999999
+  ],
+  "tests": {
+   "Cosine basis": {
+    "steps_p": 0.672103462269922,
+    "steps_median_diff": 1.0,
+    "steps_mean_diff": 7.62,
+    "slower_trials": 26,
+    "faster_trials": 23,
+    "both_safe": 49,
+    "steps_median_diff_both_safe": 1.0,
+    "safe_p": 1.0,
+    "safe_only_ours": 1,
+    "safe_only_other": 0,
+    "success_p": 1.0,
+    "steps_p_bonf": 1.0,
+    "safe_p_bonf": 1.0,
+    "success_p_bonf": 1.0
+   },
+   "No visibility": {
+    "steps_p": 9.057904604701287e-10,
+    "steps_median_diff": 203.0,
+    "steps_mean_diff": 179.1,
+    "slower_trials": 48,
+    "faster_trials": 2,
+    "both_safe": 30,
+    "steps_median_diff_both_safe": 83.5,
+    "safe_p": 1.9073486328125e-06,
+    "safe_only_ours": 20,
+    "safe_only_other": 0,
+    "success_p": 1.9073486328125e-06,
+    "steps_p_bonf": 4.528952302350644e-09,
+    "safe_p_bonf": 9.5367431640625e-06,
+    "success_p_bonf": 9.5367431640625e-06
+   },
+   "No ergodic term": {
+    "steps_p": 0.6338698158493212,
+    "steps_median_diff": 0.0,
+    "steps_mean_diff": 20.38,
+    "slower_trials": 23,
+    "faster_trials": 24,
+    "both_safe": 48,
+    "steps_median_diff_both_safe": -1.0,
+    "safe_p": 0.5,
+    "safe_only_ours": 2,
+    "safe_only_other": 0,
+    "success_p": 0.5,
+    "steps_p_bonf": 1.0,
+    "safe_p_bonf": 1.0,
+    "success_p_bonf": 1.0
+   },
+   "No survival term": {
+    "steps_p": 9.621500125135104e-10,
+    "steps_median_diff": 212.0,
+    "steps_mean_diff": 191.84,
+    "slower_trials": 48,
+    "faster_trials": 2,
+    "both_safe": 28,
+    "steps_median_diff_both_safe": 115.0,
+    "safe_p": 4.76837158203125e-07,
+    "safe_only_ours": 22,
+    "safe_only_other": 0,
+    "success_p": 4.76837158203125e-07,
+    "steps_p_bonf": 4.810750062567552e-09,
+    "safe_p_bonf": 2.384185791015625e-06,
+    "success_p_bonf": 2.384185791015625e-06
+   },
+   "Horizon-only statistic": {
+    "steps_p": 0.6499752232156574,
+    "steps_median_diff": 2.0,
+    "steps_mean_diff": 4.76,
+    "slower_trials": 28,
+    "faster_trials": 22,
+    "both_safe": 50,
+    "steps_median_diff_both_safe": 2.0,
+    "safe_p": 1.0,
+    "safe_only_ours": 0,
+    "safe_only_other": 0,
+    "success_p": 1.0,
+    "steps_p_bonf": 1.0,
+    "safe_p_bonf": 1.0,
+    "success_p_bonf": 1.0
+   }
+  },
+  "speed": {
+   "Bayes-PVA-VEC": {
+    "over_speed_pct": 0.18092584283813887,
+    "v_max": 0.575419008731842,
+    "mean_speed": 0.31541352182626725,
+    "worst_clearance": 0.023734731256961822
+   },
+   "Cosine basis": {
+    "over_speed_pct": 0.182296465999938,
+    "v_max": 0.5962227582931519,
+    "mean_speed": 0.3262603986263275,
+    "worst_clearance": 0.008531940758228301
+   },
+   "No visibility": {
+    "over_speed_pct": 0.446115591424259,
+    "v_max": 0.5900088548660278,
+    "mean_speed": 0.1801643845811486,
+    "worst_clearance": 0.021414367139339446
+   },
+   "No ergodic term": {
+    "over_speed_pct": 0.16159989026103785,
+    "v_max": 0.6119130253791809,
+    "mean_speed": 0.3038551190495491,
+    "worst_clearance": 0.022387040436267852
+   },
+   "No survival term": {
+    "over_speed_pct": 0.0,
+    "v_max": 0.5640212297439575,
+    "mean_speed": 0.23187807139009237,
+    "worst_clearance": 0.02650221961736679
+   },
+   "Horizon-only statistic": {
+    "over_speed_pct": 0.010582010582010581,
+    "v_max": 0.5829787254333496,
+    "mean_speed": 0.3211265003681183,
+    "worst_clearance": 0.024351937353610992
+   }
+  }
+ },
+ "ablation/3d_B": {
+  "n": 50,
+  "ours_safe": 50,
+  "ours_wilson": [
+   92.86523998213858,
+   99.99999999999999
+  ],
+  "tests": {
+   "Cosine basis": {
+    "steps_p": 0.12959370962520333,
+    "steps_median_diff": -7.0,
+    "steps_mean_diff": -13.12,
+    "slower_trials": 20,
+    "faster_trials": 30,
+    "both_safe": 50,
+    "steps_median_diff_both_safe": -7.0,
+    "safe_p": 1.0,
+    "safe_only_ours": 0,
+    "safe_only_other": 0,
+    "success_p": 1.0,
+    "steps_p_bonf": 0.6479685481260167,
+    "safe_p_bonf": 1.0,
+    "success_p_bonf": 1.0
+   },
+   "No visibility": {
+    "steps_p": 3.464033359939461e-09,
+    "steps_median_diff": 179.5,
+    "steps_mean_diff": 162.06,
+    "slower_trials": 47,
+    "faster_trials": 3,
+    "both_safe": 24,
+    "steps_median_diff_both_safe": 93.5,
+    "safe_p": 2.9802322387695312e-08,
+    "safe_only_ours": 26,
+    "safe_only_other": 0,
+    "success_p": 2.9802322387695312e-08,
+    "steps_p_bonf": 1.7320166799697304e-08,
+    "safe_p_bonf": 1.4901161193847656e-07,
+    "success_p_bonf": 1.4901161193847656e-07
+   },
+   "No ergodic term": {
+    "steps_p": 0.005847943786980925,
+    "steps_median_diff": 22.5,
+    "steps_mean_diff": 58.2,
+    "slower_trials": 33,
+    "faster_trials": 17,
+    "both_safe": 37,
+    "steps_median_diff_both_safe": 10.0,
+    "safe_p": 0.000244140625,
+    "safe_only_ours": 13,
+    "safe_only_other": 0,
+    "success_p": 0.000244140625,
+    "steps_p_bonf": 0.029239718934904627,
+    "safe_p_bonf": 0.001220703125,
+    "success_p_bonf": 0.001220703125
+   },
+   "No survival term": {
+    "steps_p": 2.361990780099089e-09,
+    "steps_median_diff": 194.5,
+    "steps_mean_diff": 169.0,
+    "slower_trials": 47,
+    "faster_trials": 3,
+    "both_safe": 19,
+    "steps_median_diff_both_safe": 64.0,
+    "safe_p": 9.313225746154785e-10,
+    "safe_only_ours": 31,
+    "safe_only_other": 0,
+    "success_p": 9.313225746154785e-10,
+    "steps_p_bonf": 1.1809953900495445e-08,
+    "safe_p_bonf": 4.6566128730773926e-09,
+    "success_p_bonf": 4.6566128730773926e-09
+   },
+   "Horizon-only statistic": {
+    "steps_p": 0.9761919775586838,
+    "steps_median_diff": -3.0,
+    "steps_mean_diff": 3.72,
+    "slower_trials": 23,
+    "faster_trials": 26,
+    "both_safe": 47,
+    "steps_median_diff_both_safe": -5.0,
+    "safe_p": 0.25,
+    "safe_only_ours": 3,
+    "safe_only_other": 0,
+    "success_p": 0.25,
+    "steps_p_bonf": 1.0,
+    "safe_p_bonf": 1.0,
+    "success_p_bonf": 1.0
+   }
+  },
+  "speed": {
+   "Bayes-PVA-VEC": {
+    "over_speed_pct": 0.5454293227282697,
+    "v_max": 0.6126102805137634,
+    "mean_speed": 0.29308487951755524,
+    "worst_clearance": 0.02322828921675682
+   },
+   "Cosine basis": {
+    "over_speed_pct": 0.5068635666958838,
+    "v_max": 0.5975837707519531,
+    "mean_speed": 0.30389158338308336,
+    "worst_clearance": 0.01857404190301895
+   },
+   "No visibility": {
+    "over_speed_pct": 0.09842333939571163,
+    "v_max": 0.5801839828491211,
+    "mean_speed": 0.1803110109269619,
+    "worst_clearance": 0.024276854127645492
+   },
+   "No ergodic term": {
+    "over_speed_pct": 0.14992633799662924,
+    "v_max": 0.592067301273346,
+    "mean_speed": 0.20494093433022498,
+    "worst_clearance": 0.021515441715717315
+   },
+   "No survival term": {
+    "over_speed_pct": 0.0,
+    "v_max": 0.5608938336372375,
+    "mean_speed": 0.24828992724418641,
+    "worst_clearance": 0.02759029123187065
+   },
+   "Horizon-only statistic": {
+    "over_speed_pct": 0.3031251190170167,
+    "v_max": 0.6151130795478821,
+    "mean_speed": 0.27099864959716796,
+    "worst_clearance": 0.014785160899162292
+   }
+  }
+ },
+ "ablation/3d_C": {
+  "n": 50,
+  "ours_safe": 50,
+  "ours_wilson": [
+   92.86523998213858,
+   99.99999999999999
+  ],
+  "tests": {
+   "Cosine basis": {
+    "steps_p": 0.43189505920656,
+    "steps_median_diff": -1.5,
+    "steps_mean_diff": -6.9,
+    "slower_trials": 24,
+    "faster_trials": 25,
+    "both_safe": 50,
+    "steps_median_diff_both_safe": -1.5,
+    "safe_p": 1.0,
+    "safe_only_ours": 0,
+    "safe_only_other": 0,
+    "success_p": 1.0,
+    "steps_p_bonf": 1.0,
+    "safe_p_bonf": 1.0,
+    "success_p_bonf": 1.0
+   },
+   "No visibility": {
+    "steps_p": 1.8748926197744045e-08,
+    "steps_median_diff": 151.0,
+    "steps_mean_diff": 150.92,
+    "slower_trials": 45,
+    "faster_trials": 5,
+    "both_safe": 34,
+    "steps_median_diff_both_safe": 101.0,
+    "safe_p": 3.0517578125e-05,
+    "safe_only_ours": 16,
+    "safe_only_other": 0,
+    "success_p": 3.0517578125e-05,
+    "steps_p_bonf": 9.374463098872023e-08,
+    "safe_p_bonf": 0.000152587890625,
+    "success_p_bonf": 0.000152587890625
+   },
+   "No ergodic term": {
+    "steps_p": 0.5527075921604023,
+    "steps_median_diff": 3.0,
+    "steps_mean_diff": 2.5,
+    "slower_trials": 26,
+    "faster_trials": 24,
+    "both_safe": 46,
+    "steps_median_diff_both_safe": -6.5,
+    "safe_p": 0.125,
+    "safe_only_ours": 4,
+    "safe_only_other": 0,
+    "success_p": 0.125,
+    "steps_p_bonf": 1.0,
+    "safe_p_bonf": 0.625,
+    "success_p_bonf": 0.625
+   },
+   "No survival term": {
+    "steps_p": 1.8639965474541874e-09,
+    "steps_median_diff": 230.5,
+    "steps_mean_diff": 198.56,
+    "slower_trials": 48,
+    "faster_trials": 2,
+    "both_safe": 18,
+    "steps_median_diff_both_safe": 120.0,
+    "safe_p": 4.656612873077393e-10,
+    "safe_only_ours": 32,
+    "safe_only_other": 0,
+    "success_p": 4.656612873077393e-10,
+    "steps_p_bonf": 9.319982737270936e-09,
+    "safe_p_bonf": 2.3283064365386963e-09,
+    "success_p_bonf": 2.3283064365386963e-09
+   },
+   "Horizon-only statistic": {
+    "steps_p": 0.05701904443800104,
+    "steps_median_diff": -4.5,
+    "steps_mean_diff": -21.84,
+    "slower_trials": 21,
+    "faster_trials": 27,
+    "both_safe": 49,
+    "steps_median_diff_both_safe": -5.0,
+    "safe_p": 1.0,
+    "safe_only_ours": 1,
+    "safe_only_other": 0,
+    "success_p": 1.0,
+    "steps_p_bonf": 0.2850952221900052,
+    "safe_p_bonf": 1.0,
+    "success_p_bonf": 1.0
+   }
+  },
+  "speed": {
+   "Bayes-PVA-VEC": {
+    "over_speed_pct": 0.5920945331352458,
+    "v_max": 0.610873818397522,
+    "mean_speed": 0.3607273054122925,
+    "worst_clearance": 0.01712726581096649
+   },
+   "Cosine basis": {
+    "over_speed_pct": 0.3243807427398542,
+    "v_max": 0.6003558039665222,
+    "mean_speed": 0.36044473826885226,
+    "worst_clearance": 0.02291334944963455
+   },
+   "No visibility": {
+    "over_speed_pct": 0.5147255966795226,
+    "v_max": 0.5898109078407288,
+    "mean_speed": 0.23052638746798038,
+    "worst_clearance": 0.021428146988153457
+   },
+   "No ergodic term": {
+    "over_speed_pct": 0.09206349206349207,
+    "v_max": 0.5827714204788208,
+    "mean_speed": 0.31239960141479967,
+    "worst_clearance": 0.022505955427885055
+   },
+   "No survival term": {
+    "over_speed_pct": 0.0,
+    "v_max": 0.5655515789985657,
+    "mean_speed": 0.2902926707267761,
+    "worst_clearance": 0.026398358523845672
+   },
+   "Horizon-only statistic": {
+    "over_speed_pct": 0.1342725704427832,
+    "v_max": 0.5879060626029968,
+    "mean_speed": 0.361380460858345,
+    "worst_clearance": 0.023569201707839965
+   }
+  }
+ },
+ "repeat/3d": {
+  "n": 50,
+  "first": {
+   "success": 50,
+   "safe": 50,
+   "steps_median": 94.0
+  },
+  "second": {
+   "success": 50,
+   "safe": 50,
+   "steps_median": 94.0,
+   "collisions": 0
+  },
+  "identical_trials": 50,
+  "outcome_changed": 0,
+  "median_abs_step_diff": 0.0
+ }
+}

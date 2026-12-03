@@ -1,0 +1,7 @@
+# Python 3.12. Versions with which the stored records were produced.
+jax==0.12.1
+jaxlib==0.12.1
+lqrax==0.0.6
+numpy==2.5.5
+scipy==1.18.1
+matplotlib==3.11.2

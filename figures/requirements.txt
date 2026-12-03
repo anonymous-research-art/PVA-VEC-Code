@@ -1,0 +1,7 @@
+# Rendered figures (teaser.py, concept.py, compose.py); Python 3.13. numba pins its own numpy.
+numba==0.67.0
+numpy==2.2.6
+opencv-python==4.12.0.88
+pymupdf==1.27.2
+pillow==11.3.0
+matplotlib==3.10.5

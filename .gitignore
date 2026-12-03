@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+
+# resumable evaluation caches and intermediate renders
+results/cache/
+figures/out/
